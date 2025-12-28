@@ -1,0 +1,27 @@
+{
+  "proxy": {
+    "type": "string",
+    "description": "代理地址，用于下载图片",
+    "default": ""
+  },
+  "blur_level": {
+    "type": "int",
+    "description": "封面打码程度 (0-100)，0表示不打码，100表示完全模糊",
+    "default": 50
+  },
+  "max_pages": {
+    "type": "int",
+    "description": "搜索和列表的最大页数",
+    "default": 2
+  },
+  "videos_concurrency": {
+    "type": "int",
+    "description": "视频并发数",
+    "default": 2
+  },
+  "pages_concurrency": {
+    "type": "int",
+    "description": "页面并发数",
+    "default": 1
+  }
+}
